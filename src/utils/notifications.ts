@@ -22,7 +22,7 @@ export async function requestPushPermission(): Promise<PushPermissionState> {
 export function sendBrowserPushNotification(
   title: string,
   body: string,
-  tag = 'stockkeep-expiration-alert',
+  tag = 'usefirst-expiration-alert',
 ): boolean {
   if (!isPushSupported() || Notification.permission !== 'granted') {
     return false;

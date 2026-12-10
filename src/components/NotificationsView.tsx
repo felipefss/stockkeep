@@ -561,7 +561,7 @@ export function NotificationsView({
                     type="button"
                     onClick={() =>
                       downloadTextFile(
-                        `stockkeep-alert-${new Date().toISOString().slice(0, 10)}.eml`,
+                        `usefirst-alert-${new Date().toISOString().slice(0, 10)}.eml`,
                         buildEmlFile(
                           lastEmailPreview.recipient,
                           lastEmailPreview.subject,

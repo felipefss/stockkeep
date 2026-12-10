@@ -228,7 +228,7 @@ export function CatalogueView({
               type="button"
               onClick={() =>
                 downloadTextFile(
-                  `stockkeep-inventory-${new Date().toISOString().slice(0, 10)}.csv`,
+                  `usefirst-inventory-${new Date().toISOString().slice(0, 10)}.csv`,
                   buildCsvExport(filteredItems),
                   'text/csv;charset=utf-8',
                 )
@@ -244,7 +244,7 @@ export function CatalogueView({
               type="button"
               onClick={() =>
                 downloadTextFile(
-                  `stockkeep-rotation-${new Date().toISOString().slice(0, 10)}.ics`,
+                  `usefirst-rotation-${new Date().toISOString().slice(0, 10)}.ics`,
                   buildIcsExport(items),
                   'text/calendar;charset=utf-8',
                 )

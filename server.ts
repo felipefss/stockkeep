@@ -33,7 +33,7 @@ async function startServer() {
   }
 
   app.listen(port, '0.0.0.0', () => {
-    console.log(`Stockkeep server listening on http://0.0.0.0:${port}`);
+    console.log(`useFirst server listening on http://0.0.0.0:${port}`);
   });
 }
 

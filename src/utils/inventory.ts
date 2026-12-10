@@ -162,7 +162,7 @@ export function buildIcsExport(items: PantryItem[]): string {
 
     return [
       'BEGIN:VEVENT',
-      `UID:stockkeep-${item.id}@stockkeep.local`,
+      `UID:usefirst-${item.id}@usefirst.local`,
       `DTSTAMP:${nowStamp}`,
       `DTSTART;VALUE=DATE:${dtStart}`,
       `SUMMARY:${summary.replace(/\n/g, ' ')}`,
@@ -174,7 +174,7 @@ export function buildIcsExport(items: PantryItem[]): string {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Stockkeep//Emergency Pantry Rotation//EN',
+    'PRODID:-//useFirst//Emergency Pantry Rotation//EN',
     ...events,
     'END:VCALENDAR',
   ].join('\r\n');

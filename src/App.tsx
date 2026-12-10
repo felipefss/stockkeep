@@ -71,7 +71,7 @@ export default function App() {
 
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
-    return localStorage.getItem('stockkeep-theme') === 'dark';
+    return localStorage.getItem('usefirst-theme') === 'dark';
   });
 
   const sessionAlertSentRef = useRef(false);
@@ -87,10 +87,10 @@ export default function App() {
     const root = document.documentElement;
     if (darkMode) {
       root.classList.add('dark');
-      localStorage.setItem('stockkeep-theme', 'dark');
+      localStorage.setItem('usefirst-theme', 'dark');
     } else {
       root.classList.remove('dark');
-      localStorage.setItem('stockkeep-theme', 'light');
+      localStorage.setItem('usefirst-theme', 'light');
     }
   }, [darkMode]);
 
@@ -196,7 +196,7 @@ export default function App() {
 
     if (getPushPermission() !== 'granted') return;
 
-    const alreadyNotified = sessionStorage.getItem(`stockkeep-session-push-${user.uid}`);
+    const alreadyNotified = sessionStorage.getItem(`usefirst-session-push-${user.uid}`);
     if (alreadyNotified) {
       sessionAlertSentRef.current = true;
       return;
@@ -209,7 +209,7 @@ export default function App() {
 
     if (urgent.length > 0) {
       sessionAlertSentRef.current = true;
-      sessionStorage.setItem(`stockkeep-session-push-${user.uid}`, '1');
+      sessionStorage.setItem(`usefirst-session-push-${user.uid}`, '1');
       const formatCountdown = (expirationDate: string) => {
         const d = getDaysRemaining(expirationDate);
         if (d < 0) return t('statusExpiredAgo', { days: Math.abs(d) });
@@ -426,7 +426,7 @@ export default function App() {
         userId: user.uid,
         channel: entry.channel,
         recipient: entry.recipient.slice(0, BLUEPRINT_LIMITS.EMAIL_MAX),
-        subject: entry.subject.slice(0, BLUEPRINT_LIMITS.SUBJECT_MAX) || 'Stockkeep Alert',
+        subject: entry.subject.slice(0, BLUEPRINT_LIMITS.SUBJECT_MAX) || 'useFirst Alert',
         itemCount: Math.max(0, Math.min(1000, Math.round(entry.itemCount))),
         deliveryStatus: entry.deliveryStatus,
         summary: entry.summary.slice(0, BLUEPRINT_LIMITS.SUMMARY_MAX) || 'Alert dispatched',
@@ -470,7 +470,7 @@ export default function App() {
         <div className="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg p-8 space-y-6">
           <div className="flex items-start justify-between gap-4">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-              Stockkeep
+              useFirst
             </h1>
             <LanguageSwitcher placement="down" />
           </div>
@@ -519,7 +519,7 @@ export default function App() {
       <aside className="hidden lg:flex lg:w-60 lg:flex-col lg:fixed lg:inset-y-0 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800">
         <div className="h-14 px-5 flex items-center border-b border-slate-200 dark:border-slate-800">
           <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100 whitespace-nowrap">
-            Stockkeep
+            useFirst
           </span>
         </div>
 
@@ -609,7 +609,7 @@ export default function App() {
           <aside className="relative w-64 max-w-full bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col z-50">
             <div className="h-14 px-5 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
               <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
-                Stockkeep
+                useFirst
               </span>
               <button
                 type="button"

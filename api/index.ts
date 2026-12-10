@@ -77,13 +77,13 @@ interface EmailLocaleCopy {
 
 const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
   en: {
-    defaultSubject: 'Stockkeep Expiration Alert',
+    defaultSubject: 'useFirst Expiration Alert',
     defaultHousehold: 'Emergency Pantry',
-    headerTitle: 'Stockkeep Rotation & Expiration Alert',
+    headerTitle: 'useFirst Rotation & Expiration Alert',
     headerSubtitle: (household, days) => `${household} · ${days}-day alert window`,
     summaryLine: (expired, expiring, days) =>
       `You have <strong>${expired}</strong> expired item${expired === 1 ? '' : 's'} and <strong>${expiring}</strong> item${expiring === 1 ? '' : 's'} expiring within ${days} days.`,
-    textHeader: (household) => `Stockkeep Expiration Digest — ${household}`,
+    textHeader: (household) => `useFirst Expiration Digest — ${household}`,
     textThreshold: (days) => `Alert threshold: ${days} days`,
     textCounts: (expired, expiring) => `Expired items: ${expired} | Expiring soon: ${expiring}`,
     colSupply: 'Supply',
@@ -102,16 +102,16 @@ const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
     unconfiguredMsg:
       'SMTP/Resend is not configured on this server. Alert digest prepared and logged; download the .eml file or launch your email app below.',
     webhookDelivered: 'Webhook notification dispatched successfully.',
-    cronSubject: (count, days) => `Stockkeep Alert: ${count} supplies need rotation (${days}d window)`,
+    cronSubject: (count, days) => `useFirst Alert: ${count} supplies need rotation (${days}d window)`,
   },
   'pt-BR': {
-    defaultSubject: 'Alerta de Validade Stockkeep',
+    defaultSubject: 'Alerta de Validade useFirst',
     defaultHousehold: 'Despensa de Emergência',
-    headerTitle: 'Alerta de Rodízio e Validade Stockkeep',
+    headerTitle: 'Alerta de Rodízio e Validade useFirst',
     headerSubtitle: (household, days) => `${household} · janela de alerta de ${days} dias`,
     summaryLine: (expired, expiring, days) =>
       `Você possui <strong>${expired}</strong> ${expired === 1 ? 'item vencido' : 'itens vencidos'} e <strong>${expiring}</strong> ${expiring === 1 ? 'item vencendo' : 'itens vencendo'} em até ${days} dias.`,
-    textHeader: (household) => `Resumo de Validade Stockkeep — ${household}`,
+    textHeader: (household) => `Resumo de Validade useFirst — ${household}`,
     textThreshold: (days) => `Janela de alerta: ${days} dias`,
     textCounts: (expired, expiring) => `Itens vencidos: ${expired} | Vencendo em breve: ${expiring}`,
     colSupply: 'Suprimento',
@@ -131,16 +131,16 @@ const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
       'SMTP/Resend não está configurado neste servidor. Resumo preparado e registrado; baixe o arquivo .eml ou abra seu app de e-mail abaixo.',
     webhookDelivered: 'Notificação via webhook enviada com sucesso.',
     cronSubject: (count, days) =>
-      `Alerta Stockkeep: ${count} suprimentos exigem rodízio (janela de ${days}d)`,
+      `Alerta useFirst: ${count} suprimentos exigem rodízio (janela de ${days}d)`,
   },
   es: {
-    defaultSubject: 'Alerta de Caducidad Stockkeep',
+    defaultSubject: 'Alerta de Caducidad useFirst',
     defaultHousehold: 'Despensa de Emergencia',
-    headerTitle: 'Alerta de Rotación y Caducidad Stockkeep',
+    headerTitle: 'Alerta de Rotación y Caducidad useFirst',
     headerSubtitle: (household, days) => `${household} · ventana de alerta de ${days} días`,
     summaryLine: (expired, expiring, days) =>
       `Tienes <strong>${expired}</strong> ${expired === 1 ? 'artículo caducado' : 'artículos caducados'} y <strong>${expiring}</strong> ${expiring === 1 ? 'artículo que caduca' : 'artículos que caducan'} en ${days} días.`,
-    textHeader: (household) => `Resumen de Caducidad Stockkeep — ${household}`,
+    textHeader: (household) => `Resumen de Caducidad useFirst — ${household}`,
     textThreshold: (days) => `Ventana de alerta: ${days} días`,
     textCounts: (expired, expiring) => `Caducados: ${expired} | Por caducar: ${expiring}`,
     colSupply: 'Suministro',
@@ -160,16 +160,16 @@ const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
       'SMTP/Resend no está configurado en este servidor. Resumen preparado y registrado; descarga el archivo .eml o abre tu app de correo abajo.',
     webhookDelivered: 'Notificación webhook enviada correctamente.',
     cronSubject: (count, days) =>
-      `Alerta Stockkeep: ${count} suministros requieren rotación (ventana de ${days}d)`,
+      `Alerta useFirst: ${count} suministros requieren rotación (ventana de ${days}d)`,
   },
   fr: {
-    defaultSubject: 'Alerte de Péremption Stockkeep',
+    defaultSubject: 'Alerte de Péremption useFirst',
     defaultHousehold: 'Réserve d’Urgence',
-    headerTitle: 'Alerte de Rotation et Péremption Stockkeep',
+    headerTitle: 'Alerte de Rotation et Péremption useFirst',
     headerSubtitle: (household, days) => `${household} · fenêtre d’alerte de ${days} jours`,
     summaryLine: (expired, expiring, days) =>
       `Vous avez <strong>${expired}</strong> article${expired === 1 ? '' : 's'} expiré${expired === 1 ? '' : 's'} et <strong>${expiring}</strong> article${expiring === 1 ? '' : 's'} expirant sous ${days} jours.`,
-    textHeader: (household) => `Résumé de Péremption Stockkeep — ${household}`,
+    textHeader: (household) => `Résumé de Péremption useFirst — ${household}`,
     textThreshold: (days) => `Fenêtre d’alerte : ${days} jours`,
     textCounts: (expired, expiring) => `Expirés : ${expired} | Expirent bientôt : ${expiring}`,
     colSupply: 'Article',
@@ -189,16 +189,16 @@ const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
       'SMTP/Resend n’est pas configuré sur ce serveur. Résumé préparé et enregistré ; téléchargez le fichier .eml ou ouvrez votre messagerie ci-dessous.',
     webhookDelivered: 'Notification webhook envoyée avec succès.',
     cronSubject: (count, days) =>
-      `Alerte Stockkeep : ${count} articles à renouveler (fenêtre de ${days}j)`,
+      `Alerte useFirst : ${count} articles à renouveler (fenêtre de ${days}j)`,
   },
   de: {
-    defaultSubject: 'Stockkeep-Ablaufalarm',
+    defaultSubject: 'useFirst-Ablaufalarm',
     defaultHousehold: 'Notvorrat',
-    headerTitle: 'Stockkeep Rotations- & Ablaufalarm',
+    headerTitle: 'useFirst Rotations- & Ablaufalarm',
     headerSubtitle: (household, days) => `${household} · ${days}-Tage-Warnfenster`,
     summaryLine: (expired, expiring, days) =>
       `Sie haben <strong>${expired}</strong> abgelaufene${expired === 1 ? 'n Artikel' : ' Artikel'} und <strong>${expiring}</strong> Artikel, ${expiring === 1 ? 'der' : 'die'} innerhalb von ${days} Tagen ablaufen.`,
-    textHeader: (household) => `Stockkeep-Ablaufbericht — ${household}`,
+    textHeader: (household) => `useFirst-Ablaufbericht — ${household}`,
     textThreshold: (days) => `Warnfenster: ${days} Tage`,
     textCounts: (expired, expiring) => `Abgelaufen: ${expired} | Bald fällig: ${expiring}`,
     colSupply: 'Vorrat',
@@ -218,7 +218,7 @@ const EMAIL_LOCALE_COPY: Record<SupportedLocale, EmailLocaleCopy> = {
       'SMTP/Resend ist auf diesem Server nicht konfiguriert. Bericht vorbereitet und protokolliert; laden Sie die .eml-Datei herunter oder öffnen Sie Ihre E-Mail-App.',
     webhookDelivered: 'Webhook-Benachrichtigung erfolgreich gesendet.',
     cronSubject: (count, days) =>
-      `Stockkeep-Alarm: ${count} Vorräte zur Rotation fällig (${days}T-Fenster)`,
+      `useFirst-Alarm: ${count} Vorräte zur Rotation fällig (${days}T-Fenster)`,
   },
 };
 
@@ -421,7 +421,7 @@ async function sendEmailViaProvider(params: {
 
   if (provider === 'resend') {
     try {
-      const fromAddress = process.env.SMTP_FROM || 'Stockkeep Alerts <onboarding@resend.dev>';
+      const fromAddress = process.env.SMTP_FROM || 'useFirst Alerts <onboarding@resend.dev>';
       const response = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
